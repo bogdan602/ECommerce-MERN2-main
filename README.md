@@ -13,6 +13,7 @@ E-commerce is an ever developing area. With the advancement in technology and co
 
 
 ### Technologies Used
+### Technologies Used
 
 > Frontend-> React JS
 
